@@ -10,7 +10,6 @@
   - Can click on the photo 
 6. Likes
   - Can click on upvote to like 
-  - 
 7. Comments
   - Users can add comments 
   - Comments scroll smoothly 
