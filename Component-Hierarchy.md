@@ -1,32 +1,38 @@
 Component Hierarchy
+To be reviewed concurrently with [Wireframes](https://github.com/TmNguyen12/Enchant/blob/master/wireframe/EnchantWComponents.pdf). 
 
 # Enchant Component Hierarchy 
 
 ### General 
-- App 
-  - Navbar
-  - Mainpage (all other Components are rendered inside here) 
+-----------
+- Root 
+  - App 
+    - Navbar
+    - MainPage (all other Components are rendered inside here) 
 
 ### Splash Page 
+-----------
 - Banner
 - SessionFormContainer
-  - SessionForm 
+  - SessionForm
+    - State: `session`
 
 ### Index Page 
+-----------
 - Navigation Bar 
-  - NavBar Links 
-  - Personal Nav Links 
-- PortfolioIndexItemContainer
-  - Portfolio Index (main page area) 
+  - Components
+    - NavBar Links 
+    - Personal Nav Links 
+- PortfolioIndexContainer + PortfolioIndex (main page area) 
     - PortfolioIndexItem (thumbnails) 
+      - State: `portfolio[:id]`, `user[:portfolio_id]`,`user[:id]`,`ui`
 
 ### Portfolio Open Page 
-- PortfolioView container 
-  - PortfolioView
-- SideBarUserInfo Container 
+-----------
+- PortfolioViewContainer + PortfolioView
   - SideBarUserInfo
-- SideBarPortfolioInfo Container
   - SidebarPortfolioInfo
+    - State: `portfolio[:id, :category, :media, :user_id, :views, :likes, :published_date, :name]`, `user[:id, :name, :photo]`
 - SideBarMiscLinks 
 
 
@@ -37,6 +43,7 @@ Component Hierarchy
 
 
 ### Profile Page 
+-----------
 - ProfileContainer 
   - ProfileInfo
   - ProfileStats
