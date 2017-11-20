@@ -37,7 +37,7 @@ To be reviewed concurrently with [Wireframes](https://github.com/TmNguyen12/Ench
 
 
 ### Comments Form 
--  
+-----------
 - CommentsIndexContainer + CommentsIndex
   - CommentsIndexItem
     - State: `comment[:id, :user_id, :portfolio_id, :body, :date_time]`
