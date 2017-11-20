@@ -1,1 +1,1 @@
-+ [Wireframes](/wireframes/EnchantWComponents.pdf)
++ [Wireframes](https://github.com/TmNguyen12/Enchant/blob/master/wireframe/EnchantWComponents.pdf)
