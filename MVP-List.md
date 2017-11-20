@@ -2,7 +2,7 @@
 2. A production README (NB: check out the sample production README -- you'll write this later)
 3. Hosting on Heroku
 4. Portfolio Viewing
-   - Users see thumbnails of porfolios
+   - Users see thumbnails of portfolio
    - Can click on thumbnail to see portfolio
    - Scrolling is smooth with infinite scroll
 5. Explore Portfolios
