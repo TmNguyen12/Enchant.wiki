@@ -1,1 +1,1 @@
-Wireframes go here
++ [Wireframes](/wireframes/EnchantWComponents.pdf)
