@@ -37,9 +37,10 @@ To be reviewed concurrently with [Wireframes](https://github.com/TmNguyen12/Ench
 
 
 ### Comments Form 
-- CommentsIndexContainer
-  - CommentsIndex
-    - CommentsIndexItem
+-  
+- CommentsIndexContainer + CommentsIndex
+  - CommentsIndexItem
+    - State: `comment[:id, :user_id, :portfolio_id, :body, :date_time]`
 
 
 ### Profile Page 
@@ -48,6 +49,7 @@ To be reviewed concurrently with [Wireframes](https://github.com/TmNguyen12/Ench
   - ProfileInfo
   - ProfileStats
   - ProfileText
-- ProfileIndexContainer
-  - ProfileIndex 
-    - ProfileIndexItems (thumbnails) 
+    - State: `user[:id, :name, :myPortfolios, :followers, :following, :appreciations, :project_views, :about_me]
+- ProfileIndexContainer + ProfileIndex
+  - ProfileIndexItems (thumbnails)  
+    - State: `user[:id,:myPortfolios]`, `portfolio[:id, :thumbnail, :name, :category, :views, :likes]`
