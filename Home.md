@@ -4,7 +4,7 @@ Welcome to the Enchant wiki!
 [Enchange Heroku]() 
 
 + [MVP list](mvp-list)
-+ [Schema](schema)
++ [Database-Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](company-hierarchy)
