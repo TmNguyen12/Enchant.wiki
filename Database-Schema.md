@@ -7,13 +7,14 @@ Portfolios
 | `id` | integer | not null, primary key |
 | `name` | string | not null | 
 | `category` | string | |
-| `thumbnail` | image | |
+| `thumbnail` | string | |
 | `images` | string | url from AWS |
 | `videos` | string | url from youtube |  
 | `author_id` | string | not null, indexed | 
 | `published_date` | datetime| not null |
 |has_many :views|
 has_many :comments
+has_many :likes
 belongs_to :author 
 - `author_id` references `users`
 - items we will need with joins 
