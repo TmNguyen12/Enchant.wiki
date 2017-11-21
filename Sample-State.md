@@ -6,7 +6,7 @@
                 username: 'truong', 
                 about_me: 'textextext', 
                 photo: photo, 
-                portfolios: {
+                projects: {
                   2: {
                     id: 2, 
                     name: 'landscape', 
@@ -35,7 +35,7 @@
               }
             }
 
-            portfolio:{
+            project:{
               2: {
                 id: 2, 
                 name: 'landscape', 
@@ -56,14 +56,14 @@
                 1: {
                   id: 1,
                   user_id: 4,
-                  portfolio_id: 5,
+                  project_id: 5,
                   body: 'hello what do you want',
                   timestamp: 2/35/23:2342
                 }
                 3: {
                   id: 3, 
                   user_id: 4, 
-                  portfolio_id: 4, 
+                  project_id: 4, 
                   body: 'text', 
                   timestamp: 3/5/17
                 }
