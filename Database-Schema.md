@@ -52,22 +52,6 @@ has_many :comments
   - portfolios I've liked 
   - Comments I've left 
 
-Portfolio_comments_join
-----------
-| column name       | data type      |    details     |
-| ------------------| :-------------:|:---------------|
-| `portfolio_id` | integer | | 
-| `comment_id` | integer | | 
-
-
-Comments_join
-----------
-| column name       | data type      |    details     |
-| ------------------| :-------------:|:---------------|
-| `comment_id` | integer | | 
-| `user_id` | integer | | 
-
-
 Likes_join 
 ----------
 | column name       | data type      |    details     |
