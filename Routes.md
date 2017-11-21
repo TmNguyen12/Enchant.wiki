@@ -4,10 +4,10 @@ Frontend Routes
 --------------
 - `/login`
 - `/signup`
-- `/index` - portfolio index page 
+- `/index` - project index page 
 - `/users/:userid` - user profile 
-- `/portfolio/:portfolioID` - portfolio show 
-- `/portfolio/:portfolioID/edit` - update a portfolio 
+- `/project/:projectID` - project show 
+- `/project/:projectID/edit` - update a project 
 
 
 API Endpoints 
@@ -16,14 +16,14 @@ API Endpoints
 - `GET /api/users` - returns the user inform for the User Search feature
 - `POST /api/users` - sign up 
 
-`portfolio`
-- `GET /api/portfolios` -returns an index of all portfolios 
-- `GET /api/portfolios/:id` - returns the show page for a portfolio
-- `Post /api/porfolios` - creats a portfolio 
+`project`
+- `GET /api/projects` -returns an index of all projects 
+- `GET /api/projects/:id` - returns the show page for a project
+- `Post /api/projects` - creats a project 
  
 
 `comments`
--  `GET /api/portfolios/:id/comments` - returns the index of comments for that portfolio 
--  `POST /api/portfolios/:id/comments` - creates a comment 
--  `DELETE /api/portfolios/:id/comments/:id` - delete comment 
--  `PATCH /api/portfolios/:id/comments/:id` - edit comment 
+-  `GET /api/projects/:id/comments` - returns the index of comments for that project 
+-  `POST /api/projects/:id/comments` - creates a comment 
+-  `DELETE /api/projects/:id/comments/:id` - delete comment 
+-  `PATCH /api/projects/:id/comments/:id` - edit comment 
