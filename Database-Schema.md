@@ -8,7 +8,8 @@ Portfolios
 | `name` | string | not null | 
 | `category` | string | |
 | `thumbnail` | image | |
-| `media` | image | | 
+| `images` | string | url from AWS |
+| 'videos' | string | url from youtube |  
 | `author_id` | string | not null, indexed | 
 | `published_date` | datetime| not null |
 |has_many :views|
