@@ -6,20 +6,21 @@ Frontend Routes
 - `/signup`
 - `/index` - project index page 
 - `/users/:userid` - user profile 
-- `/project/:projectID` - project show 
+- `/project/:projectID` - project show
+- `/project/:projectID` - create project
 - `/project/:projectID/edit` - update a project 
 
 
 API Endpoints 
 ---------------
 `users`
-- `GET /api/users` - returns the user inform for the User Search feature
 - `POST /api/users` - sign up 
+- 'GET /api/users/:id' see users profile page 
 
 `project`
 - `GET /api/projects` -returns an index of all projects 
 - `GET /api/projects/:id` - returns the show page for a project
-- `Post /api/projects` - creats a project 
+- `PATCH /api/projects/:id` - creates a project 
  
 
 `comments`
