@@ -14,7 +14,6 @@ Portfolios
 | `published_date` | datetime| not null |
 |has_many :views|
 has_many :comments
-has_many :followers
 belongs_to :author 
 - `author_id` references `users`
 - items we will need with joins 
@@ -43,8 +42,10 @@ Users
 | `password_digest` | string | |
 | ` about_me` | text | |
 | ` photo` | image | | 
+|`location`| string | 
 has_many :portfolios
-has_many :portfolios_following
+has_many :following
+has_many :followers
 has_many :portfolios_liked
 has_many :comments
 - items we will need with joins
@@ -65,5 +66,6 @@ Followers join
 ----------
 | column name       | data type      |    details     |
 | ------------------| :-------------:|:---------------|
-| `portfolio_id` | integer | | 
-| `user_id` | integer | | 
+| `author_id` | integer | | 
+| `follower_id` | integer | | 
+- users follow other users (not portfolios)
