@@ -1,6 +1,6 @@
 # DB Schema 
 
-Portfolios
+Projects
 -----------
 | column name       | data type      |    details     |
 | ------------------| :-------------:|:---------------|
@@ -20,8 +20,8 @@ belongs_to :author
 - items we will need with joins 
   - author name 
   - number of views
-  - comments associated with this portfolio 
-  - followers of this portfolio 
+  - comments associated with this project 
+  - followers of this project 
   
 Comments
 ----------
@@ -29,7 +29,7 @@ Comments
 | ------------------| :-------------:|:---------------|
 | `id` | integer | not null, primary key| 
 | `user_id` | integer | not null, index | 
-| `portfolio_id`| integer | not null, index |
+| `project_id`| integer | not null, index |
 | `body` | text | not null | 
 | `timestamp` | datetime | not null| 
 
@@ -44,22 +44,22 @@ Users
 | ` about_me` | text | |
 | ` photo` | image | | 
 |`location`| string | 
-has_many :portfolios
+has_many :projects
 has_many :following
 has_many :followers
-has_many :portfolios_liked
+has_many :projects_liked
 has_many :comments
 - items we will need with joins
-  - myPortfolios
-  - portfolios I'm following
-  - portfolios I've liked 
+  - myProjects
+  - projects I'm following
+  - projects I've liked 
   - Comments I've left 
 
 Likes_join 
 ----------
 | column name       | data type      |    details     |
 | ------------------| :-------------:|:---------------|
-| `portfolio_id` | integer | | 
+| `project_id` | integer | | 
 | `user_id` | integer | | 
 
 
@@ -69,4 +69,4 @@ Followers join
 | ------------------| :-------------:|:---------------|
 | `author_id` | integer | | 
 | `follower_id` | integer | | 
-- users follow other users (not portfolios)
+- users follow other users (not projects)
