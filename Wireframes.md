@@ -1,6 +1,6 @@
 Sign-in 
 ----------------
-![Signin Page]https://github.com/TmNguyen12/Enchant/blob/master/docs/wireframes/Enchant.png)
+![Signin Page](https://github.com/TmNguyen12/Enchant/blob/master/docs/wireframes/Enchant.png)
 
 
 Portfolio Index
