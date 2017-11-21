@@ -23,21 +23,22 @@ To be reviewed concurrently with [Wireframes](https://github.com/TmNguyen12/Ench
   - Components
     - NavBar Links 
     - Personal Nav Links 
-- PortfolioIndexContainer + PortfolioIndex (main page area) 
-    - PortfolioIndexItem (thumbnails) 
-      - State: `portfolio[:id]`, `user[:portfolio_id]`,`user[:id]`,`ui`
+- ProjectIndexContainer + ProjectIndex (main page area) 
+    - ProjectIndexitem (thumbnails) 
+      - State: `project[:id]`, `user[:project_id]`,`user[:id]`,`ui`
 
-### Portfolio Open Page 
+### Project Open Page 
 -----------
-- PortfolioViewContainer + PortfolioView
+- ProjectViewContainer + ProjectView
   - SideBarUserInfo
-  - SidebarPortfolioInfo
-    - State: `portfolio[:id, :category, :media, :user_id, :views, :likes, :published_date, :name]`, `user[:id, :name, :photo]`
+  - SidebarProjectInfo
+    - State: `project[:id, :category, :media, :user_id, :views, :likes, :published_date, :name]`, `user[:id, :name, :photo]`
 - SideBarMiscLinks 
 
 
 ### Comments Form 
 -----------
+- CommentsInputComponent
 - CommentsIndexContainer + CommentsIndex
   - CommentsIndexItem
     - State: `comment[:id, :user_id, :portfolio_id, :body, :date_time]`
@@ -45,7 +46,7 @@ To be reviewed concurrently with [Wireframes](https://github.com/TmNguyen12/Ench
 
 ### Profile Page 
 -----------
-- ProfileContainer 
+- ProfileContainer     
   - ProfileInfo
   - ProfileStats
   - ProfileText
