@@ -15,7 +15,7 @@ Portfolios
 |has_many :views|
 has_many :comments
 has_many :followers
-has_one :author 
+belongs_to :author 
 - `author_id` references `users`
 - items we will need with joins 
   - author name 
