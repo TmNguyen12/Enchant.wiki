@@ -40,7 +40,7 @@ Users
 | ------------------| :-------------:|:---------------|
 | `id` | integer | not null, primary key| 
 | `username` | string | not null, add index | 
-| `password_digest` | string | |
+| `password_digest` | string | not null |
 | ` about_me` | text | |
 | ` photo` | image | | 
 |`location`| string | 
