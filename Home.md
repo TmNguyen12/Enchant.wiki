@@ -1,7 +1,7 @@
 Welcome to the Enchant wiki!
 
 #Enchant Proposal 
-[Enchange Heroku]() 
+[Enchange Heroku](https://enchants.herokuapp.com/) 
 
 + [MVP list](mvp-list)
 + [Database-Schema](database-schema)
