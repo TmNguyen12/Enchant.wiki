@@ -22,14 +22,27 @@ belongs_to :author
   - number of views
   - comments associated with this project 
   - followers of this project 
-  
+
+Items
+----------
+| column name       | data type      |    details     |
+| ------------------| :-------------:|:---------------|  
+| `id` | integer | not null, primary key| 
+| `project_id`| integer | index |
+|`body`| text| | 
+|`image_file_name`| string | |
+|`image_content_type` | string | |
+|`image_file_size`| integer | |
+|`image_updaed_at`| datetime| | 
+
+
 Comments
 ----------
 | column name       | data type      |    details     |
 | ------------------| :-------------:|:---------------|
 | `id` | integer | not null, primary key| 
-| `user_id` | integer | not null, index | 
-| `project_id`| integer | not null, index |
+| `user_id` | integer | index | 
+| `project_id`| integer | index |
 | `body` | text | not null | 
 | `timestamp` | datetime | not null| 
 
@@ -40,6 +53,8 @@ Users
 | ------------------| :-------------:|:---------------|
 | `id` | integer | not null, primary key| 
 | `username` | string | not null, add index | 
+| `fname` | string | not null|
+| `lname` | string | not null|
 | `password_digest` | string | not null |
 |`session_token` | string | not null| 
 | ` about_me` | text | |
@@ -62,6 +77,7 @@ Likes_join
 | ------------------| :-------------:|:---------------|
 | `project_id` | integer | | 
 | `user_id` | integer | | 
+- should nest an index of these 
 
 
 Followers join
