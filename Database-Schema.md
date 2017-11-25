@@ -5,10 +5,10 @@ Projects
 | column name       | data type      |    details     |
 | ------------------| :-------------:|:---------------|
 | `id` | integer | not null, primary key |
-| `name` | string | not null | 
+| `title` | string | not null | 
+| `description` | text | |
 | `category` | string | |
 | `thumbnail` | string | |
-| `images` | string | url from AWS |
 | `videos` | string | url from youtube |  
 | `author_id` | string | not null, indexed | 
 | `published_date` | datetime| not null |
