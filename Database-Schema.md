@@ -8,7 +8,7 @@ Projects
 | `title` | string | not null | 
 | `description` | text | |
 | `category` | string | |
-| `thumbnail` | string | |
+| `thumbnail_url` | string | |
 | `videos` | string | url from youtube |  
 | `author_id` | string | not null, indexed | 
 | `published_date` | datetime| not null |
