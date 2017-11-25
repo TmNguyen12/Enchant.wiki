@@ -59,6 +59,10 @@ Users
 |`session_token` | string | not null| 
 | ` about_me` | text | |
 |`location`| string | 
+|`image_file_name" | string | | 
+|`image_content_type" | string | | 
+| `image_file)size" | integer | | 
+|`image_updated_at`| datetime| | 
 has_many :projects
 has_many :following
 has_many :followers
