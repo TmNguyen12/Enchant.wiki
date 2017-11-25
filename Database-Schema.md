@@ -58,7 +58,6 @@ Users
 | `password_digest` | string | not null |
 |`session_token` | string | not null| 
 | ` about_me` | text | |
-| ` photo` | image | | 
 |`location`| string | 
 has_many :projects
 has_many :following
