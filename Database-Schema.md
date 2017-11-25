@@ -80,8 +80,8 @@ Likes_join
 ----------
 | column name       | data type      |    details     |
 | ------------------| :-------------:|:---------------|
-| `project_id` | integer | | 
-| `user_id` | integer | | 
+| `project_id` | integer | index | 
+| `user_id` | integer | index | 
 - should nest an index of these 
 
 
@@ -89,6 +89,7 @@ Followers join
 ----------
 | column name       | data type      |    details     |
 | ------------------| :-------------:|:---------------|
-| `author_id` | integer | | 
-| `follower_id` | integer | | 
+| `author_id` | integer | index | 
+| `follower_id` | integer | index| 
 - users follow other users (not projects)
+- we'll need two nested indexes 
