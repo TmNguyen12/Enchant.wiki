@@ -29,11 +29,13 @@ Items
 | ------------------| :-------------:|:---------------|  
 | `id` | integer | not null, primary key| 
 | `project_id`| integer | index |
-|`body`| text| | 
+|`type`| string | index (video, image, text) |
+|`text`| text | | 
+|`caption`| text| | 
 |`image_file_name`| string | |
 |`image_content_type` | string | |
 |`image_file_size`| integer | |
-|`image_updaed_at`| datetime| | 
+|`image_updated_at`| datetime| | 
 
 
 Comments
