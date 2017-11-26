@@ -51,6 +51,23 @@
               }
             }
 
+            items:{
+              byId:{
+                1:{
+                id: 1, 
+                project_id: 2, 
+                type: image, 
+                text, , 
+                caption: 'nothing', 
+                image_file_name: 'car.png', 
+                image_content_type: 'image', 
+                image_file_size: 32,
+                image_updated_at: 2/3/1:1200
+               }
+              }
+              allIds:[2]
+            }
+
             comments: {
               byId: {
                 1: {
